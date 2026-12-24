@@ -1,19 +1,19 @@
-# Hi, I'm Donghui 👋
+# Donghui Lim · 임동휘
 
 **Crypto Quant Researcher & HFT Systems Engineer** · Seoul, Korea
 
 알파 리서치부터 전략 개발, 주문 집행, 실거래 운영까지 직접 만들고 돌립니다.
 2026년 하반기에는 순수 Rust로 만든 트레이딩 시스템 위에서 **코인원 현물 전략(마켓메이킹 중심)을 개발·운영하며 누적 거래대금 약 500억 원**을 거래했습니다.
 
-🔗 **Portfolio** — https://donghui-0126.github.io &nbsp;·&nbsp; 📫 lukedonghui@gmail.com
+🔗 [github.com/donghui-0126](https://github.com/donghui-0126) &nbsp;·&nbsp; 📫 lukedonghui@gmail.com
 
 ## At a Glance
 
 | | |
 |---|---|
 | **실거래** | 코인원 KRW 현물 누적 거래대금 **약 500억 원** · 체결 약 29만 건 |
-| **시스템** | 순수 Rust 트레이딩 시스템 — 60 crates · 18개 거래소·브로커 어댑터 · 2,500+ commits |
-| **지연** | 시세 수신 → 주문 p99 **3.5~9.5 ms → 0.4~1.2 ms** (실시간 시세, 모의 주문 측정) |
+| **시스템** | 순수 Rust 트레이딩 시스템 — 60 crates · 18개 거래소·브로커 시세 어댑터 · 2,500+ commits |
+| **지연** | 시세 수신 → 주문 p99 **3.5–9.5 ms → 0.4–1.2 ms** (실시간 시세, 모의 주문 측정) |
 | **범위** | 시세 수집 → 피처 → 모델 → 전략 → 주문·체결 → 리스크 관리 → 모니터링 |
 
 ## Recent Work — 2026.07 ~ 현재
@@ -53,15 +53,18 @@
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| **amuredo-OMS-v2** | 순수 Rust 트레이딩 시스템. 시세 수집부터 전략 실행, 주문, 리스크 관리까지 통합. 엔진 벤치마크 tick-to-trade **p50 4.23µs · 218K tps** | `Rust` `Private` |
-| [StoryQuant](https://github.com/donghui-0126/StoryQuant) | News-driven KR equity app — LLM(gpt-4o-mini) headline classification + RAG. **Honest validation: filters 70~90% noise.** Supabase·Render 실배포 · [live ↗](https://donghui-0126.github.io/StoryQuant/) | `Python` `JS` `LLM` |
-| [heuristiX](https://github.com/donghui-0126/heuristiX-v2) | LLM dispatching-rule evolution for dynamic FJSSP — EoH 4-operator 진화, 6-mode RAG ablation, Rust DES sim + 대시보드 · [live ↗](https://heuristix.onrender.com) | `Python` `Rust` `LLM` |
+| **amuredo-OMS-v2** | 순수 Rust 트레이딩 시스템. 시세 수집부터 전략 실행, 주문, 리스크 관리까지 통합. 엔진 벤치마크 tick-to-trade **p50 4.23µs** (네트워크·모델 추론 제외) | `Rust` `Private` |
+| **VirtualExchange** | 포워드 테스트용 가상 거래소. 호가 대기열 위치를 추적해 내 앞 물량이 빠진 만큼만 체결하고, 주문·시세 지연을 주입해 실거래 조건을 재현 | `Rust` `Julia` `Private` |
+| **amuredo-alphafactor** | 크립토 선물 알파 리서치 플랫폼. 641개 심볼 × 22.7만 개 5분봉, 거래량 바 엔진(약 3배 고속화), 6-window walk-forward 검증. Claude와 대화하며 실험을 설계·실행·해석 | `Julia` `Python` `Private` |
+| [StoryQuant](https://github.com/donghui-0126/StoryQuant) | 뉴스 기반 한국 주식 인텔리전스 앱. LLM으로 헤드라인을 분류해 **노이즈 70–90%를 걸러내고**, RAG로 가격 변동의 원인을 추적. 검색 8–10초 → 약 2초 · [live ↗](https://donghui-0126.github.io/StoryQuant/) | `Python` `JS` `LLM` |
+| [HeuristiX](https://github.com/donghui-0126/heuristiX-v2) | 공급망 교란 상황의 동적 생산 스케줄링(FJSSP)에서 LLM으로 디스패칭 규칙을 진화시키는 연구 플랫폼. 관련 논문 5편 정리·구현, 6-mode RAG ablation, Rust 시뮬레이터. **2026 캡스톤 경진대회 본선** · [live ↗](https://heuristix.onrender.com) | `Python` `Rust` `LLM` |
 | [amure-do](https://github.com/donghui-0126/amure-do) / [amure-db](https://github.com/donghui-0126/amure-db) | Rust graph-RAG 지식 엔진 — 임베딩+그래프 3-layer 검색, 도메인 불문 가설 기반 연구 엔진으로 일반화 | `Rust` |
 
 ## Awards
 
 | Year | Competition | Result |
 |------|------------|--------|
+| 2026 | 경희대학교 캡스톤 디자인 경진대회 (HeuristiX) | **본선 진출 (상위 5팀)** |
 | 2025 | Jane Street - Real-Time Market Data Forecasting (Kaggle) | Bronze Medal |
 | 2024 | BDA X ASCEND - Bitcoin Volatility Prediction | 우수상 |
 | 2023 | WorldQuant Alphaton Korea | 3rd Place |
@@ -114,6 +117,8 @@
 **2025 · Julia OMS — 온몸 비틀기 최적화**
 - 🔴 **문제** — 리서치를 실거래로. GC가 있는 Julia로 *마이크로초 핫패스*를 버틸 수 있나?
 - 🟢 **해결** — Julia로 OMS를 직접 구현하고 성능을 극한까지 짜냄:
+  - 핫패스 전용 자료구조 직접 설계 — `DoubleBuffer` · `IdxSet`(dirty index) · `EfficientDict` · 링버퍼 · hot-connection 풀
+  - Channel로 피처 생산↔소비를 분리하고 단일 상태는 `Atomic`으로 관리해 lock 경합 최소화
   - `@view` zero-copy 슬라이싱 · `@inbounds` 경계검사 제거
   - pre-allocation + in-place(`!`) 버퍼 재사용으로 **heap allocation 극한 감소**
   - type stability 확보(`@code_warntype`), 핫루프 박싱·동적 디스패치 제거
@@ -123,7 +128,7 @@
 
 **2026 상반기 · 순수 Rust OMS** 🦀
 - 🔴 **문제** — FFI 경계 오버헤드와 Julia *GC 압박*이 레이턴시·안정성의 병목.
-- 🟢 **해결** — OMS 전면을 순수 Rust로 마이그레이션. zero-alloc 상태머신, 11개 거래소 통합 → **tick-to-trade p50 4.23µs · 218K tps** (엔진 벤치마크).
+- 🟢 **해결** — OMS 전면을 순수 Rust로 마이그레이션. zero-alloc 상태머신과 멀티 거래소 통합 → **tick-to-trade p50 4.23µs** (엔진 벤치마크, 네트워크·모델 추론 제외).
 
 **2026 하반기 · 실거래 마켓메이킹**
 - 🔴 **문제** — 빠른 엔진만으로는 부족하다. 실거래에서는 *체결 유실, 장부 불일치, 꼬리 지연*이 손익을 좌우한다.
@@ -143,7 +148,7 @@
 
 **02 · 피더 & 피처 스토어** — feeder · FeatureStore
 - 🔴 **문제** — 초당 수만 메시지를 받아 *수십~수백 피처를 GC·락 없이* 실시간 계산하려면?
-- 🟢 **해결** — 피더(WS producer) → MatchingEngine → Channel 경쟁 소비. 오브젝트 풀(`get_from_pool!`/`release_to_pool!`)·`StaticRingBuffer`로 **heap 할당 0**. FeatureStore는 3계층(Online/Offline/Cross), `ColumnStore` row-major f64 **zero-copy**, EMA 윈도우(갭 시 0 감쇠), **HeartBeat**가 1초 끊긴 피드 감지. → **online 99 features**(Brief 22 · Tick 21 · OrderFlow 56), FeatureStoreSession×4·FeedSession×4 병렬.
+- 🟢 **해결** — 피더(WS producer) → MatchingEngine → Channel 경쟁 소비. 오브젝트 풀(`get_from_pool!`/`release_to_pool!`)·`StaticRingBuffer`로 **heap 할당 0**. FeatureStore는 3계층(Online/Offline/Cross)이고 피처가 다른 피처를 구독하는 의존성 DAG 구조라 선언만으로 새 피처를 추가, `ColumnStore` row-major f64 **zero-copy**, EMA 윈도우(갭 시 0 감쇠), **HeartBeat**가 1초 끊긴 피드 감지. → **online 99 features**(Brief 22 · Tick 21 · OrderFlow 56), FeatureStoreSession×4·FeedSession×4 병렬.
 
 **03 · 모델 레이어** — PricingSession · DoubleBuffer
 - 🔴 **문제** — 한 전략이 *수십~99개 피처를 읽고 여러 모델을 µs 단위로 추론*해야 한다. 전략이 피처를 직접 계산하면 sim↔live 정합성이 깨진다.
@@ -175,23 +180,14 @@
 <details>
 <summary><b>Quant Research</b> — 상반기까지의 분석·검증 주제</summary>
 
-시스템 구축에서 끝내지 않고, 실제 데이터로 시그널을 검증하고 전략을 **forward test**까지 돌립니다.
+데이터 분석 → 1초 백테스트 → 가상 거래소 포워드 테스트 → 실거래로 이어지는 검증 흐름을 만들었습니다.
 
-**Market Microstructure**
-- 오더북 **큐 마이크로구조** 리서치 + 분석 툴링 (빗썸)
-
-**ML / 통계 분석**
-- BTC·SOL **fair-value 모델링** — 피처 엔지니어링 + walk-forward 검증
-- 팩터 분석 `IC · IR · hit ratio`, 뉴스 sentiment scoring
-- sim↔forward **parity 감사**, fee sweep, EV table, calibration
-
-**Forward Test**
-- **BTC 낙주매매** — 급락 후 반등 dip-buy 전략
-- **WLD** pair-reversion 전략
-- **국내 거래소 MM** (빗썸 등) 마켓메이킹
-- SOL · DOGE 모델 기반 MM, 실시간 forward-test 대시보드로 sim↔live 추적
-
-- 빗썸 수수료 0bp 기간 누적 거래대금 10억 원 이상
+- **Market Microstructure** — 오더북 큐 마이크로구조 리서치, cross-symbol·cross-exchange 시그널
+- **ML / 통계** — BTC·SOL 공정가 모델링, SHAP 모델 해석, HAC 기반 유의성 검정, `IC · IR · hit ratio` 팩터 분석
+- **팩터 리서치** — premium(basis·김프) · open interest · funding rate · momentum · volume · VWAP
+- **Forward Test** — BTC 급락 반등 매매, WLD pair-reversion, 모델 기반 MM(SOL·DOGE), 크로스섹셔널 롱숏 4종
+- **검증** — sim↔forward parity 감사, fee sweep, walk-forward, calibration
+- **실거래** — 빗썸 수수료 0bp 기간 누적 거래대금 10억 원 이상
 
 </details>
 
